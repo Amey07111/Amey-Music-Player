@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Song 1",
+    "artist": "Amey Music",
+    "file": "assets/music/song1.mp3",
+    "cover": "assets/images/song1.png"
+  },
+  {
+    "name": "Song 2",
+    "artist": "Amey Music",
+    "file": "assets/music/song2.mp3",
+    "cover": "assets/images/song2.png"
+  },
+  {
+    "name": "Song 3",
+    "artist": "Amey Music",
+    "file": "assets/music/song3.mp3",
+    "cover": "assets/images/song3.png"
+  },
+  {
+    "name": "Song 4",
+    "artist": "Amey Music",
+    "file": "assets/music/song4.mp3",
+    "cover": "assets/images/song4.png"
+  },
+  {
+    "name": "Song 5",
+    "artist": "Amey Music",
+    "file": "assets/music/song5.mp3",
+    "cover": "assets/images/song5.png"
+  },
+  {
+    "name": "Song 6",
+    "artist": "Amey Music",
+    "file": "assets/music/song6.mp3",
+    "cover": "assets/images/song6.png"
+  },
+  {
+    "name": "Song 7",
+    "artist": "Amey Music",
+    "file": "assets/music/song7.mp3",
+    "cover": "assets/images/song7.png"
+  },
+  {
+    "name": "Song 8",
+    "artist": "Amey Music",
+    "file": "assets/music/song8.mp3",
+    "cover": "assets/images/song8.png"
+  },
+  {
+    "name": "Song 9",
+    "artist": "Amey Music",
+    "file": "assets/music/song9.mp3",
+    "cover": "assets/images/song9.png"
+  },
+  {
+    "name": "Song 10",
+    "artist": "Amey Music",
+    "file": "assets/music/song10.mp3",
+    "cover": "assets/images/song10.png"
+  }
+]

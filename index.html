@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amey Music Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+  <h2>🎵 Amey Music</h2>
+  <p id="visitor-count" class="visitor">👀 0 Visits</p>
+
+  <button id="menu-home" class="menu active">🏠 Home</button>
+  <button id="menu-fav" class="menu">❤️ Favorites</button>
+  <button id="menu-recent" class="menu">🕘 Recently</button>
+
+  <div class="shuffle-box">
+    <button id="shuffle">🔀 Shuffle</button>
+    <button id="repeat">🔁 Repeat</button>
+  </div>
+</aside>
+
+  <main class="main">
+
+    <div class="topbar">
+      <input type="text" id="search" placeholder="Search songs...">
+      <button id="voice">🎤</button>
+    </div>
+
+    <div class="now-playing">
+      <img id="cover" src="assets/images/song1.png" alt="cover">
+
+      <div class="info">
+        <p>NOW PLAYING</p>
+        <h1 id="title">Song 1</h1>
+        <h4 id="artist">Amey Music</h4>
+      </div>
+    </div>
+
+    <h3>Playlist</h3>
+    <div id="playlist"></div>
+
+  </main>
+</div>
+
+<footer class="player">
+
+  <audio id="audio"></audio>
+
+  <button id="prev">⏮</button>
+  <button id="play" class="play">▶</button>
+  <button id="next">⏭</button>
+
+  <span id="current">0:00</span>
+
+  <input type="range" id="progress" value="0">
+
+  <span id="duration">0:00</span>
+
+  🔊
+  <input type="range" id="volume" min="0" max="100" value="80">
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
